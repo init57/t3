@@ -1,0 +1,14 @@
+C:\Users\Usuario\Documents\Empresa-Bus--master\bin\Debug\Empresa Bus.exe.config
+C:\Users\Usuario\Documents\Empresa-Bus--master\bin\Debug\Empresa Bus.exe
+C:\Users\Usuario\Documents\Empresa-Bus--master\bin\Debug\Empresa Bus.pdb
+C:\Users\Usuario\Documents\Empresa-Bus--master\obj\Debug\Empresa Bus.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\Empresa-Bus--master\obj\Debug\Empresa Bus.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\Empresa-Bus--master\obj\Debug\Empresa Bus.exe
+C:\Users\Usuario\Documents\Empresa-Bus--master\obj\Debug\Empresa Bus.pdb
+C:\Users\UCA40423\Documents\Empresa_Buses-main\bin\Debug\Empresa Bus.exe.config
+C:\Users\UCA40423\Documents\Empresa_Buses-main\bin\Debug\Empresa Bus.exe
+C:\Users\UCA40423\Documents\Empresa_Buses-main\bin\Debug\Empresa Bus.pdb
+C:\Users\UCA40423\Documents\Empresa_Buses-main\obj\Debug\Empresa Bus.csproj.AssemblyReference.cache
+C:\Users\UCA40423\Documents\Empresa_Buses-main\obj\Debug\Empresa Bus.csproj.CoreCompileInputs.cache
+C:\Users\UCA40423\Documents\Empresa_Buses-main\obj\Debug\Empresa Bus.exe
+C:\Users\UCA40423\Documents\Empresa_Buses-main\obj\Debug\Empresa Bus.pdb
